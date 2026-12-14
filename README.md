@@ -6,6 +6,13 @@ Noor Infotech is an IT and software company based in Malegaon, Maharashtra, Indi
 
 Our main product is **Wigital Campus**, a web-based school and college ERP covering admissions, student records, fees, attendance, exams and results, library, and certificates.
 
+## Released packages
+
+- **[php-gst-invoice](https://github.com/noor-infotech/php-gst-invoice)** — Indian GST invoice calculation in plain PHP: CGST/SGST vs IGST by place of supply, Section 170 rounding, amount in words, GSTIN validation. `composer require noor-infotech/php-gst-invoice`
+- **[php-api-response](https://github.com/noor-infotech/php-api-response)** — one consistent JSON response envelope for PHP APIs, with helpers for success, errors, and pagination. `composer require noor-infotech/php-api-response`
+- **[php-education-csv-import](https://github.com/noor-infotech/php-education-csv-import)** — validate education CSV files row by row against your own schema, with per-row error reports and duplicate detection. `composer require noor-infotech/php-education-csv-import`
+- **[wp-admin-utilities](https://github.com/noor-infotech/wp-admin-utilities)** — NISS Admin Utilities, a small WordPress plugin for common admin tweaks. No tracking, no upsells, everything off by default.
+
 ## What you will find here
 
 - **Developer tools** — small PHP and Laravel utilities we use ourselves
