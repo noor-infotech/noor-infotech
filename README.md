@@ -13,6 +13,14 @@ Our main product is **Wigital Campus**, a web-based school and college ERP cover
 - **[php-education-csv-import](https://github.com/noor-infotech/php-education-csv-import)** — validate education CSV files row by row against your own schema, with per-row error reports and duplicate detection. `composer require noor-infotech/php-education-csv-import`
 - **[wp-admin-utilities](https://github.com/noor-infotech/wp-admin-utilities)** — NISS Admin Utilities, a small WordPress plugin for common admin tweaks. No tracking, no upsells, everything off by default.
 
+## Contributions to other projects
+
+We also contribute back to the open-source projects we build on:
+
+- **[league/csv](https://github.com/thephpleague/csv)** — documentation: a worked example for validating CSV records before import, with per-row error reporting ([merged](https://github.com/thephpleague/csv/pull/660)).
+- **[Academico](https://github.com/academico-sis/academico)** — a complete Hindi translation of the school platform's interface ([in review](https://github.com/academico-sis/academico/pull/510)).
+- **[WP-CLI handbook](https://github.com/wp-cli/handbook)** — proposed site-maintenance recipes for the Common Tasks guide ([issue](https://github.com/wp-cli/handbook/issues/695)).
+
 ## What you will find here
 
 - **Developer tools** — small PHP and Laravel utilities we use ourselves
