@@ -18,7 +18,7 @@ Our main product is **Wigital Campus**, a web-based school and college ERP cover
 We also contribute back to the open-source projects we build on:
 
 - **[league/csv](https://github.com/thephpleague/csv)** — documentation: a worked example for validating CSV records before import, with per-row error reporting ([merged](https://github.com/thephpleague/csv/pull/660)).
-- **[Academico](https://github.com/academico-sis/academico)** — a complete Hindi translation of the school platform's interface ([in review](https://github.com/academico-sis/academico/pull/510)).
+- **[Academico](https://github.com/academico-sis/academico)** — a complete Hindi translation of the school platform's interface, 911 strings ([merged](https://github.com/academico-sis/academico/pull/510)).
 - **[WP-CLI handbook](https://github.com/wp-cli/handbook)** — proposed site-maintenance recipes for the Common Tasks guide ([issue](https://github.com/wp-cli/handbook/issues/695)).
 
 ## What you will find here
